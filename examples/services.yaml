@@ -1,0 +1,12 @@
+observatory:
+  name: Observatory
+  role: Records fictional nightly observations.
+  evidence: Sample observations in the demo
+  check: Confirm that the latest log includes a timestamp and a station.
+  related: [weather]
+weather:
+  name: Weather station
+  role: Supplies cloud cover estimates.
+  evidence: Synthetic station readings
+  check: Confirm that the latest reading includes a unit.
+  related: [observatory]
