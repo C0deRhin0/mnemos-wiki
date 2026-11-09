@@ -1,0 +1,7 @@
+{
+  "issuer": "https://identity.example.org",
+  "jwks_url": "https://identity.example.org/.well-known/jwks.json",
+  "resource": "https://connector.example.org/mcp",
+  "owner_subject": "replace-with-owner-subject",
+  "client_ids": ["example-client"]
+}
