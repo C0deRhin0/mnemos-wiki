@@ -1,0 +1,231 @@
+/* Shared note layout for the workspace and published snapshots. */
+.wiki-reader {
+ --reader-ink:#f2efea;
+ --reader-muted:#b3abb7;
+ --reader-rule:#3a353e;
+ --reader-accent:#c5afe8;
+ --reader-text:system-ui,sans-serif;
+ color:var(--reader-ink);
+ min-width:0;
+}
+.wiki-reader-header {
+ margin-block:0 18px;
+ padding-bottom:14px;
+ border-bottom:1px solid var(--reader-rule);
+}
+.wiki-reader .wiki-reader-header h1 {
+ margin:0 0 10px;
+ font-family:var(--reader-text)!important;
+ font-weight:650;
+ line-height:1.1;
+ letter-spacing:-.035em;
+ font-size:clamp(2rem,4.3vw,3.3rem);
+ overflow-wrap:anywhere;
+}
+.wiki-reader .wiki-reader-meta {
+ margin:0;
+ font-family:var(--reader-text)!important;
+ font-size:.86rem;
+ line-height:1.55;
+ color:var(--reader-muted);
+ overflow-wrap:anywhere;
+}
+.wiki-reader .wiki-reader-body {
+ grid-area:article;
+ margin:0;
+ padding:0;
+ width:100%;
+ max-width:72ch;
+ min-width:0;
+ border:0;
+ background:none;
+ font:1rem/1.7 var(--reader-text)!important;
+ overflow-wrap:anywhere;
+}
+.wiki-reader-body :is(h1,h2,h3,h4,h5,h6) { line-height:1.24; margin:1.6em 0 .55em; }
+.wiki-reader-body > :is(h1,h2,h3,h4,h5,h6):first-child { margin-top:.2em; }
+.wiki-reader-body a, .wiki-reader-contents a { color:var(--reader-accent); }
+.wiki-reader-body pre { display:block; max-width:100%; overflow:auto; }
+.wiki-table-scroll {
+ max-width:100%;
+ overflow-x:auto;
+ margin:1em 0;
+}
+.wiki-table-scroll:focus-visible { outline:2px solid var(--reader-accent,#c9b5ef); outline-offset:2px; }
+.wiki-table-scroll > table,
+.wiki-reader-body .wiki-table-scroll > table {
+ display:table;
+ width:max-content;
+ min-width:100%;
+ max-width:none;
+ margin:0;
+ border-collapse:collapse;
+}
+.wiki-table-scroll :is(th,td) { max-width:28rem; white-space:normal; overflow-wrap:break-word; vertical-align:top; }
+.wiki-table-scroll th { white-space:nowrap; }
+.wiki-reader-body details > summary { cursor:pointer; }
+.wiki-reader-body pre { white-space:pre; overflow-wrap:normal; }
+.wiki-reader-contents { grid-area:outline; margin-bottom:18px; min-width:0; }
+.wiki-reader-contents summary {
+ cursor:pointer;
+ color:var(--reader-ink);
+ font-weight:650;
+ padding:9px 0;
+ border-bottom:1px solid var(--reader-rule);
+}
+.wiki-reader-contents nav { display:grid; gap:4px; padding-block:7px; }
+.wiki-reader-contents nav a { display:block; text-decoration:none; padding:5px 0; font-size:.875rem; overflow-wrap:anywhere; }
+.wiki-reader-contents nav a:hover { text-decoration:underline; }
+.wiki-reader-grid { display:grid; grid-template-columns:minmax(0,1fr); grid-template-areas:"outline" "article"; }
+.wiki-reader-grid > .wiki-reader-contents[hidden] { display:none; }
+@media(min-width:1080px) {
+ .wiki-reader-grid:has(.wiki-reader-contents:not([hidden])) { grid-template-columns:minmax(0,1fr) minmax(150px,25ch); grid-template-areas:"article outline"; column-gap:28px; }
+ .wiki-reader-contents { align-self:start; position:sticky; top:14px; max-height:80dvh; overflow:auto; padding-left:14px; border-left:1px solid var(--reader-rule); }
+}
+
+/* Shared code styling for the Library, its Markdown preview and published notes. */
+:is(.reader-body, #preview-text, .markdown-note, .tiptap) :is(code, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+}
+:is(.reader-body, #preview-text, .markdown-note, .tiptap) code {
+  color: #e2d3ff;
+  background: #211b2b;
+  border: 1px solid #493a5b;
+  border-radius: 4px;
+  padding: .1em .32em;
+  font-size: .86em;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+:is(.reader-body, #preview-text, .markdown-note, .tiptap) pre {
+  background: #101018;
+  border: 1px solid #393044;
+  border-radius: 6px;
+  margin: 1em 0;
+  padding: .85rem 1rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+  tab-size: 4;
+}
+:is(.reader-body, #preview-text, .markdown-note, .tiptap) pre code {
+  color: #e2e0ec;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  white-space: inherit;
+  overflow-wrap: normal;
+  font-size: .86rem;
+}
+
+/* Preserve alignment and expose horizontal overflow in plain-text diagrams. */
+:is(.reader-body, #preview-text, .markdown-note, .detail-body) pre {
+  box-sizing: border-box;
+  max-width: 100%;
+  text-align: start;
+  scrollbar-color: #766789 #101018;
+  scrollbar-width: thin;
+}
+:is(.reader-body, #preview-text, .markdown-note, .detail-body) pre > code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+.wiki-code-overflow:focus-visible {
+  outline: 2px solid var(--reader-accent, #c5afe8);
+  outline-offset: 2px;
+}
+.wiki-diagram {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 1rem 0;
+  padding: clamp(.6rem, 2vw, 1rem);
+  border: 1px solid #393044;
+  border-radius: 6px;
+  background: #101018;
+}
+.wiki-diagram-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+.wiki-diagram-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: .65rem;
+}
+.wiki-diagram-button {
+  cursor: pointer;
+  padding: .35rem .65rem;
+  border: 1px solid #493a5b;
+  border-radius: 4px;
+  background: #211b2b;
+  color: #e2d3ff;
+  font: inherit;
+}
+.wiki-legacy-diagram > pre { margin-bottom: .35rem; }
+.wiki-legacy-diagram > button { margin-bottom: .55rem; }
+.wiki-diagram summary { color: var(--reader-muted, #b3abb7); }
+.wiki-diagram-status { color: var(--reader-muted, #b3abb7); }
+.wiki-diagram-dialog {
+  box-sizing: border-box;
+  width: min(96vw, 100rem);
+  height: 90dvh;
+  max-height: 90dvh;
+  overflow: hidden;
+  padding: clamp(.45rem, 1vw, 1rem);
+  color: #f2efea;
+  background: #101018;
+  border: 1px solid #625275;
+  border-radius: 6px;
+}
+.wiki-diagram-dialog[open] { display: grid; grid-template-rows: auto minmax(0,1fr); gap: .6rem; }
+.wiki-diagram-dialog::backdrop { background: rgb(0 0 0 / 72%); }
+.wiki-diagram-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; }
+.wiki-diagram-toolbar > output { color: #c5afe8; width: 4ch; text-align: end; }
+.wiki-diagram-toolbar > button:disabled { opacity: .55; cursor: default; }
+.wiki-diagram-toolbar > button[aria-pressed="true"] { border-color: #c5afe8; }
+.wiki-diagram-toolbar .wiki-diagram-close { margin-inline-end: auto; }
+.wiki-diagram-dialog-scroll {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  border: 1px solid #393044;
+  border-radius: 4px;
+  scrollbar-color: #766789 #101018;
+}
+.wiki-diagram-surface {
+  box-sizing: border-box;
+  width: max-content;
+  height: max-content;
+  min-width: 100%;
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: .65rem;
+}
+.wiki-diagram-bounds { position: relative; overflow: hidden; }
+.wiki-diagram-bounds > .wiki-diagram-dialog-content {
+  position: absolute;
+  inset: 0 auto auto 0;
+  max-width: none;
+  margin: 0;
+  transform-origin: 0 0;
+  white-space: pre;
+  text-align: start;
+}
+.wiki-diagram-bounds > img { height: auto; }
+.wiki-diagram-bounds > pre { width: max-content; height: max-content; }
+.wiki-diagram-can-pan .wiki-diagram-bounds { cursor: grab; }
+.wiki-diagram-is-panning .wiki-diagram-bounds { cursor: grabbing; }
+.wiki-diagram-staging {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: -20000px;
+  visibility: hidden;
+  pointer-events: none;
+}
+.wiki-diagram-staging { width: 900px; height: 600px; border: 0; }
