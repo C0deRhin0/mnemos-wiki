@@ -1,0 +1,25 @@
+{
+  "name": "visual",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild editor-entry.js --bundle --minify --outfile=../visual.js && esbuild reader-entry.js --bundle --minify --outfile=../reader.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tiptap/core": "3.35.0",
+    "@tiptap/extension-image": "3.35.0",
+    "@tiptap/extension-placeholder": "3.35.0",
+    "@tiptap/extension-table": "3.35.0",
+    "@tiptap/markdown": "3.35.0",
+    "@tiptap/starter-kit": "3.35.0",
+    "dompurify": "3.5.0",
+    "esbuild": "0.28.2",
+    "marked": "18.3.0"
+  },
+  "private": true
+}
