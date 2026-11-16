@@ -51,3 +51,4 @@ Reader results can include text that mentions other spaces. A space grant filter
 The browser uses local JavaScript, a Markdown renderer and a sandboxed Mermaid frame. Unsupported rich-editor syntax opens in source mode to preserve the original. Formatting helpers only infer code references for eligible generated or provably agent-authored text. Handwritten notes retain the author's Markdown.
 
 The deployment keeps ownership simple through one filesystem and one owner. There is no distributed locking, tenant isolation, collaborative live editing or automatic encrypted replication. Use a filesystem with reliable advisory locks, atomic replacement and symlinks.
+<!-- Review follow-up details for architecture documentation -->
