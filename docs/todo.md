@@ -26,3 +26,4 @@ Standalone tasks in Horizon / To Do. A related project idea, research note, or o
 - The receipt contains the note link and saved revision. Identical captures are safe to retry.
 <!-- Refine the surrounding context for todo documentation -->
 <!-- Review follow-up details for todo documentation -->
+<!-- Align local documentation for todo documentation -->
