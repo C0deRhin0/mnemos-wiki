@@ -53,3 +53,4 @@ The browser uses local JavaScript, a Markdown renderer and a sandboxed Mermaid f
 The deployment keeps ownership simple through one filesystem and one owner. There is no distributed locking, tenant isolation, collaborative live editing or automatic encrypted replication. Use a filesystem with reliable advisory locks, atomic replacement and symlinks.
 <!-- Review follow-up details for architecture documentation -->
 <!-- Align local documentation for architecture documentation -->
+<!-- Refine the surrounding context for architecture documentation -->
