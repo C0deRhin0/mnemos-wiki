@@ -60,3 +60,4 @@ Keep private imports under `runtime/imports`. Review their contents before runni
 The fixture schema is in [the import test](../tests/test_storage.py). For large generated notes, inspect `server/compact_large_pages.py` on a disposable copy first. It splits generated content into linked sections. Rebuild after imports. Check the quality report before sharing. The example data does not configure a scheduler, external service or live monitoring.
 <!-- Clarify implementation notes for workflows documentation -->
 <!-- Capture a cleanup item for workflows documentation -->
+<!-- Document the next adjustment for workflows documentation -->
