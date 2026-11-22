@@ -20,3 +20,4 @@ Dated activity notes in Work / Activity / Daily.
 
 - Find the existing note for the date before preparing a create or append.
 - Review the exact changes and obtain owner approval before committing.
+<!-- Clarify implementation notes for daily activity documentation -->
