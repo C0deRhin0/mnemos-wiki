@@ -26,3 +26,4 @@ Shared rules for Wiki writes. Apply the destination's own standard where one is 
 - Use the same proposal ID to resume a commit. Correct actionable validation errors before reporting a blocker.
 - Report the save receipt, then check the same note ID and revision through the reader before calling it published.
 <!-- Review follow-up details for wiki writing documentation -->
+<!-- Align local documentation for wiki writing documentation -->
