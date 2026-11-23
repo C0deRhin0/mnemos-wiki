@@ -79,3 +79,4 @@ Project documentation under Horizon / Projects, including a dedicated project’
 - For an explicit request to ingest, use the dedicated direct Project tool. It validates sources, placement and revisions before saving. If the owner requests a preview, keep that request in review. To Do capture does not authorize changes to a project.
 <!-- Capture a cleanup item for projects documentation -->
 <!-- Document the next adjustment for projects documentation -->
+<!-- Clarify implementation notes for projects documentation -->
