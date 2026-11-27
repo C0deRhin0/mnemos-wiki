@@ -298,3 +298,4 @@ Cancel a pending proposal. Committed changes retain their original receipt.
 <!-- Capture a cleanup item for tools documentation -->
 <!-- Document the next adjustment for tools documentation -->
 <!-- Clarify implementation notes for tools documentation -->
+<!-- Capture a cleanup item for tools documentation -->
