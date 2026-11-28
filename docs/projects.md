@@ -90,3 +90,4 @@ Project documentation under Horizon / Projects, including a dedicated project’
 <!-- Document the next adjustment for projects documentation -->
 <!-- Clarify implementation notes for projects documentation -->
 <!-- Capture a cleanup item for projects documentation -->
+<!-- Document the next adjustment for projects documentation -->
